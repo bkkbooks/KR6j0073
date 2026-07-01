@@ -1,0 +1,43 @@
+canonical_identifier: bkk:krp/KR6j0073/v1
+canonical_location: https://kanripo.org/bkk/KR6j0073/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 總釋陀羅尼義讚
+  identifiers:
+    alt_id:
+    - T18n0902
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0902.xml
+    old_id: T18n0902
+  edition:
+    short: bkk
+editions:
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0073_000.yaml, hash: 'sha256:e8120364caa4343a5e3e038dcd9054987a1adaec0aef24d6e4cdd0554430e481'}
+  - {seq: 1, filename: KR6j0073_001.yaml, hash: 'sha256:2870f63f9c0d972189c76b94a99f2de6724d016d547e498c7c8c6f410bb48849'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0073_000.markers.yaml, hash: 'sha256:d2092535cfe51112111abb7ef7c188dfeb2f4c72117aebecb6655544515a9508'}
+  - {seq: 1, role: markers, filename: assets/KR6j0073_001.markers.yaml, hash: 'sha256:de8aff86ac7e3f67822d638327acb56b6e8b64dcaa0cda870da00edfecf2ecd1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0073_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 852
+  label: 總釋陀羅尼義讚
+  type: juan
+  level: 1
+hash: sha256:1d9866a0d3d808261b9d5b4b6ed6a46425c5251338dd848611cc2842d37cf2b6
