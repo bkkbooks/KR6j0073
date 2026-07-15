@@ -25,7 +25,13 @@ assets:
   - {seq: 0, role: markers, filename: assets/KR6j0073_000-T.markers.yaml, hash: 'sha256:b07cffab8d00aee6379e63d2c469be3ee2cc545a0526351ff9d45afb969eddae'}
   - {seq: 1, role: markers, filename: assets/KR6j0073_001-T.markers.yaml, hash: 'sha256:f98f21b5f4e4e4701fec454d683398eb2cea2b2281597885660e8f3ca2643059'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR6j0073_T_001-juan-start, span: [body, 0, 852]}
+- ref:
+    seq: 1
+    marker_id: KR6j0073_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 852
   label: 總釋陀羅尼義讚
   type: juan
   level: 1
